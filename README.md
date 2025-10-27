@@ -1,2 +1,16 @@
-# Gobuddy-Bus-Tracking
-A bus tracking app using QR code to get estimation time. When scan qr code, it will save data into SUPABASE and fetch the data into dart by using the machine learning method to get estimation time to each bus. The accuracy will getting more accurate while the collect more data/
+# gobuddy
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
